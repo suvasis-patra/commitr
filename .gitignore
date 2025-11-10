@@ -1,0 +1,28 @@
+# Binaries
+noter
+*.exe
+*.out
+*.bin
+
+# Temporary files
+*.log
+*.tmp
+*.swp
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# Go build cache & workspace
+*.test
+/build/
+vendor/
+
+# Editor/IDE settings
+.vscode/
+.idea/
+*.iml
+
+# Makefile outputs
+dist/
+bin/

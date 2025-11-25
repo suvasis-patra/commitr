@@ -26,3 +26,6 @@ vendor/
 # Makefile outputs
 dist/
 bin/
+.env
+commitr
+response.json
